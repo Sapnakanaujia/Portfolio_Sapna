@@ -1,25 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+//import { Nav } from "react-bootstrap";
+import Navbar from "./Components/NavBar/Navbar.jsx";
+import Home from "./Components/Home/Home.jsx";
+import About from "./Components/About/About.jsx";
+import Experience from "./Components/Experience/Experience.jsx";
+import Projects from "./Components/Projects/Projects.jsx";
+import Footer from "./Components/Footer/Footer.jsx";
+function App(){
+  return( 
+  <div className="bg-[#171d32] h-auto w-full overflow-hidden">;
+  <Navbar />
+  <Home />
+  <About />
+  <Experience />
+  <Projects />
+  <Footer />
+  </div>
   );
 }
 
-export default App;
+export default App
